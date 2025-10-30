@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display+SC:ital,wght@1,400;1,700;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h2>Markian Tsypuk</h2>
+    </header>
+    <div class="navbar">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="over-mij.html">Over mij</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+    <div class="page" id="contact">
+        <h2>Dank u wel voor uw aandacht!<br>Als u een contact wil nemen, dan <br>kun u hier de formulier in te vullen of naar <span>mijnnaam@mijnpost.com</span> schrijven.</h2>
+        <div class="formulier">
+            <h1>formulier</h1>
+            <!--met form tag kun je interactieve elementen toe te voegen aan je website-->
+            <form action="contact.html">
+                <label for="#voornaam">Typ uw voornaam:</label>
+                <input type="text" id="voornaam" name="voornaam" placeholder="Voornaam">
+                <label for="#achternaam">Typ uw achternaam:</label>
+                <input type="text" id="acternaam" name="achternaam" placeholder="Achternaam">
+                <label for="#email">Typ uw email:</label>
+                <input type="email" id="email" name="email" placeholder="Email">
+                <label for="#info">Typ uw bericht:</label>
+                <textarea id="info" name="info" rows="5" cols="100">
+                </textarea>
+                <input type="submit" value="Stuur Het!">
+            </form>
+        </div>
+    </div>
+    <footer id="exeption_footer">
+        <p>Bij het gebruik van deze website is de gebruiker verplicht alle privacyrechten in acht te nemen.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,213 @@
+/*in css kun je je website toepassen, dus alle code die er staat is voor het uiterlijk van de website*/
+
+html{
+    /* zorgt voor vloeiend scrollen */
+    scroll-behavior: smooth;
+}
+.navbar{
+    /*'stick' de positie van een element in een specifieke plek*/
+    position: sticky;
+    /*maakt een element flexibel tot toepassingen*/
+    display: flex;
+    /*zet de positie van een element op 0 van bovenkant*/
+    top: 0%;
+    /*zet de breedte van een element*/
+    width: 100%;
+    /*zet de achtergrondkleur*/
+    background-color: #301130;
+    /*centreert alle elementen van navbar*/
+    justify-content: center;
+    align-items: center;
+    /*zet de textkleur*/
+    color: #f2bc94;
+    /* verwijdert standaard margin*/
+    margin: 0%;
+}
+ul{
+    width: 100%;
+    display: flex;
+    /* verwijdert opsommingstekens van een lijst */
+    list-style: none;
+    justify-content: space-around;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    background-color: #f7ede2;
+}
+.tiles{
+    display: flex;
+    /* maakt het element vier keer zo snel kleiner dan de andere flex-items als de container kleiner wordt */
+    flex-shrink: 4;
+    flex-direction: column;
+    /* centreert de tekst */
+    text-align: center;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: #ffb8b1;
+    width: 100%;
+    color: #301130;    
+}
+.tile{
+    /* maakt div rond */
+    border-radius: 7%;
+    display: flex;
+    flex-shrink: 1;
+    flex-direction: column;
+    margin: 12% 0 12% 0;
+    background-color: #d38d86;
+    width: 50%;
+    align-items: center;
+    padding: 10%;
+}
+.tile a{
+    color: #301130;
+}
+.page{
+    display: flex;
+    flex-direction: column;
+    flex-shrink:2;
+    color: #301130;
+}
+h2, h1{
+    /*zet het lettertype*/
+    font-family: "Playfair Display SC", serif;
+    font-weight: 900;
+    font-style: italic;
+}
+a{
+    color: #f2bc94;
+    text-decoration: none;
+    font-family: "Playfair Display SC", serif;
+    font-weight: 600;
+    font-style: italic;
+}
+.main{
+    display: flex;
+    flex-direction: row;
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    background-color: #f7ede2;
+}
+footer{
+    color:#f2bc94;
+    /*zet de positie van een element op 0 van onderkant*/
+    bottom: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #301130;
+    width: 100%;
+}
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 0%;
+    color: #f2bc94;
+    width: 100%;
+    background-color: #301130;
+    margin: 0%;
+}
+#erf img{
+    /* past de afbeelding in*/
+    object-fit: contain;
+    width: 50%;
+}
+#dip img{
+    object-fit: contain;
+    width: 40%;
+}
+#werk img{
+    object-fit: contain;
+    width: 70%;
+}
+.avatar img{
+    width: 30%;
+    object-fit: contain;
+}
+.avatar{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.avatar h1{
+    color: #301130;
+    /*zet een bepaalde border*/
+    border-style: none none none solid;
+    padding-left: 1%;
+    /*kantelt het element schuin*/
+    transform:skew(-20deg)
+}
+.werken{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-around;
+    flex-shrink: 3;
+    width: 100%;
+}
+#voor_werk{
+    background-color: #f7ede2;
+    flex-direction: row;
+    /*zorgt dat elementen in container kunnen versprijden*/
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+#werk_deel{
+    width: 20%;
+    padding: 8%;
+    margin: 5%;
+}
+.werken h1{
+    color: #301130;
+}
+#contact h2{
+    text-align: center;
+    color: #301130;
+}
+.werken img{
+    object-fit: contain;
+    width: 70%;
+}
+p{
+    font-family: "Montserrat", sans-serif;
+}
+span{
+    color: #f2bc94;
+    /*onderlijnt de text*/
+    text-decoration: underline;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    align-items: flex-start;
+    font-family: "Montserrat", sans-serif;
+}
+.formulier{
+    color: #301130;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#exeption_footer{
+    position: absolute;
+}
+.content{
+    padding: 2%;
+}
+#over-mij{
+    align-items: center;
+    text-align: left;
+    flex-wrap: wrap;
+}
+#over-mij p{
+    padding: 25px;
+    margin: 25px;
+}

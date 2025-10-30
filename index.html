@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<!--html is een structuur van de website-->
+<html>
+<!--head is een deel van code met alle data van website-->
+<head>
+    <!--title element geeft een titel naar je webpagina-->
+    <title>Portfolio</title>
+    <!--zo worden alle custom fonts gekoppeld-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display+SC:ital,wght@1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <!--zo wordt een css bestand aan html gekoppeld-->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<!--body is een content van je website-->
+<body>
+    <!--header is een bowenste deel van je website-->
+    <header>
+        <!--met h maak je een kop. Hoe groter de cijfer, hoe kleiner is de grotte-->
+        <h2>Markian Tsypuk</h2>
+    </header>
+    <!--div is een container, waar kun je meerdere elementen storen. Elke div kun je een class geven. Het geeft een mogelijkheid om een bepaald elementen te wijzigen-->
+    <div class="navbar">
+        <!--untitled list-->
+        <ul>
+            <!--li is een lijst element-->
+            <!--a is een link tag, die ergens na toe lijdt.-->
+            <li><a href="index.html">Home</a></li>
+            <li><a href="over-mij.html">Over mij</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+        <div class="main">
+            <div class="tiles">
+                <div class="tile" id="werk"><a href="#werken">
+                    <h2>Mijn werken</h2>
+                    <!--met img tag voeg je een afbeelding aan de website toe-->
+                    <img src="img/werken.png" alt="suitcase">
+                </a>
+                </div>
+                <div class="tile" id="erf"><a href="#ervaring">
+                    <h2>Mijn ervaring</h2>
+                    <img src="img/kennissen.png" alt="kennissen">
+                </a>   
+                </div>
+                <div class="tile" id="dip"><a href="#diploma">
+                    <h2>Diploma's</h2>
+                    <img src="img/dimloma_v2.png" alt="diploma">
+                </a>
+                </div>   
+            </div>
+            <div class="page">
+                <div class="content">
+                    <div class="avatar">
+                        <img src="img/icon.png" alt="icon">
+                        <h1>Software & Game <br> Developer</h1>
+                    </div>
+                    <!--p tag creert een paragraaf-->
+                    <p>Op deze pagina ziet u mijn werken, diploma en werkvaardigheden.</p>
+                </div>
+                <div class="werken" id="werken">
+                    <h1>Mijn werken</h1>
+                    <div class="tiles" id="voor_werk">
+                        <div class="tile" id="werk_deel">
+                            <h1>Strategische Bordspel</h1>
+                            <img src="img/project_logo.png">
+                            <p>Een groepproject, waar ik een deel heb genomen</p>
+                        </div>
+                        <div class="tile" id="werk_deel">
+                            <h1>Portfolio website</h1>
+                            <img src="img/website.png">
+                            <p>U zit nu in deze website</p>
+                        </div>
+                        <div class="tile" id="werk_deel">
+                            <h1>Mijn volgende project</h1>
+                            <img src="img/werken.png">
+                            <p>Een plek voor mijn volgende project</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="ervaring" id="ervaring">
+                    <div class="werken">
+                        <h1 >Mijn ervaring</h1>
+                        <div class="tiles" id="voor_werk">
+                            <div class="tile" id="werk_deel">
+                                <h1>C#</h1>
+                                <img src="img/c-sharp.png">
+                                <p>Bassis kennis over syntax en OOP</p>
+                            </div>
+                            <div class="tile" id="werk_deel">
+                                <h1>Swift</h1>
+                                <img src="img/swift.png">
+                                <p>Ervaring met SwiftUI en OOP gehad.<br>Kan in xCode werken. </p>
+                            </div>
+                            <div class="tile" id="werk_deel">
+                                <h1>HTML</h1>
+                                <img src="img/html.png">
+                                <p>Syntax en structuur van een taal</p>
+                            </div>
+                            <div class="tile" id="werk_deel">
+                                <h1>CSS</h1>
+                                <img src="img/css.png">
+                                <p>Weet de belangrijkste parameters van objecten<br> en kan met box model omgaan</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="diploma" id="diploma">
+                    <div class="werken">
+                        <h1 >Diploma's</h1>
+                        <div class="tiles" id="voor_werk">
+                            <div class="tile" id="werk_deel">
+                                <h1>Volledige algemene middelbare schoolopleiding's diploma </h1>
+                                <img src="img/oekrainse_diploma.jpg">
+                                <p>Deze schoolopleiding duurt 11 jaar en is gelijkwaardig tot Nederlandse HAVO opleiding</p>
+                            </div>
+                            <div class="tile" id="werk_deel">
+                                <h1>MBO 4: Software & Game Developer</h1>
+                                <img src="img/oekrainse_diploma.jpg">
+                                <p>De opleiding, die ik nu volg</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    <!--footer is een onderkant van je website-->
+    <footer>
+        <p>Bij het gebruik van deze website is de gebruiker verplicht alle privacyrechten in acht te nemen.</p>
+    </footer>
+</body>
+</html>
