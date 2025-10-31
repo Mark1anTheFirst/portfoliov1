@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Over mij</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display+SC:ital,wght@1,400;1,700;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h2>Recoil</h2>
+    </header>
+    <div class="navbar">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="over-mij.html">Over mij</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+    <div class="recoil">
+        <div class="project-trailer">
+            <video controls aria-label="Recoil project trailer">
+                <source src="video/Trailer.mp4" type="video/mp4">
+                Uw browser ondersteunt deze video niet.
+            </video>
+        </div>
+
+        <div class="project-info">
+            <h3>Over dit project</h3>
+            <p>“Recoil” is een dynamische platformer met shooter-mechanieken, waarin de speler zijn wapen niet alleen gebruikt om vijanden te verslaan, maar ook om zichzelf hoger te lanceren via de terugslag. Het doel van de game is om zo hoog mogelijk te komen zonder te sterven. Onderweg komt de speler verschillende soorten vijanden tegen – zowel vliegende als lopende – die een extra uitdaging vormen. Zolang je je wapen hebt, zijn obstakels en tegenstanders te overwinnen.</p>
+            <p><a href="contact.html">Meer informatie / contact</a></p>
+            <p><a class="repo-button" href="https://github.com/Mark1anTheFirst/MiniGame" target="_blank" rel="noopener noreferrer" aria-label="Bekijk repository op GitHub">Bekijk op GitHub</a></p>
+        </div>
+    </div>
+    <div class="project-details">
+        <div class="details-left">
+            <section class="mijn-bijdrage">
+                <h3>Mijn bijdrage</h3>
+                <p>Voor dit project was ik verantwoordelijk voor de implementatie van de logica voor het opslaan en uploaden van data, zodat spelers hun voortgang konden behouden en delen. Daarnaast heb ik het wapenmenu ontworpen en geïmplementeerd, waardoor de speler gemakkelijk tussen verschillende wapens kon wisselen.
+
+Ook werkte ik aan het visuele ontwerp van het project: ik maakte op papier concepten voor alle menu’s en de HUD, zodat de interface overzichtelijk en gebruiksvriendelijk was.
+
+Tijdens het project vervulde ik bovendien de rol van scrum master. In deze rol was ik verantwoordelijk voor het beheren van de Git-repository, het coördineren van de samenwerking binnen mijn groep, en het bijhouden en organiseren van alle projectbestanden. Hierdoor kon het team efficiënt werken en bleef de voortgang van het project goed overzichtelijk.</p>
+            </section>
+
+            <section class="script-screenshots">
+                <h3>Script screenshots</h3>
+                <div class="script-screenshot-grid">
+                    <img src="img/Script_screenshot_1.png" alt="Script screenshot 1">
+                    <img src="img/Script_screenshot_2.png" alt="Script screenshot 2">
+                    <img src="img/Script_screenshot_3.png" alt="Script screenshot 3">
+                </div>
+            </section>
+
+            <section class="gameplay">
+                <h3>Gameplay</h3>
+                <p>Je gebruikt “recoil” van wapens om het karakter naar een specifieke richting te sturen. Dat doe je met behulp van een simpel Touch & Drag systeem ontworpen voor mobiel gebruik.</p>
+                <p>De speler kan verschillende wapens in het hoofdmenu voor valuta ontgrendelen. Elk wapen heeft zijn uniek patroon van het schieten, waardoor de variatie van het spel uitgebreid wordt en het spel interessant blijft voor de speler.</p>
+                <p>Platforms die speler gebruikt om omhoog te komen kunnen bewegen in een bepaalde richting. Dit creëert veel meer verschillende scenario’s waardoor spelvariatie omhooggaat.</p>
+            </section>
+
+            <section class="screenshots">
+                <h3>Screenshots</h3>
+                <div class="screenshot-grid">
+                    <img src="img/Recoil_gameplay_1.png" alt="Screenshot 1">
+                    <img src="img/Recoil_gameplay_2.png" alt="Screenshot 2">
+                    <img src="img/Recoil_menu.png" alt="Screenshot 3">
+                    <img src="img/Recoil_weapon_shop.png" alt="Screenshot 4">
+                </div>
+            </section>
+        </div>
+    </div>
+    
+    <!-- Lightbox modal for script screenshots -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-hidden="true" aria-label="Screenshot preview">
+        <button class="lightbox-close" aria-label="Sluiten">×</button>
+        <img class="lightbox-img" src="" alt="Grotere screenshot">
+        <div class="lightbox-caption" aria-hidden="false"></div>
+    </div>
+
+    <footer id="exeption_footer">
+        <p>Bij het gebruik van deze website is de gebruiker verplicht alle privacyrechten in acht te nemen.</p>
+    </footer>
+    
+    <script>
+        (function(){
+            const lightbox = document.getElementById('lightbox');
+            const lbImg = lightbox.querySelector('.lightbox-img');
+            const lbCaption = lightbox.querySelector('.lightbox-caption');
+            const closeBtn = lightbox.querySelector('.lightbox-close');
+
+            function openLightbox(src, alt){
+                lbImg.src = src;
+                lbImg.alt = alt || '';
+                lbCaption.textContent = alt || '';
+                lightbox.classList.add('open');
+                lightbox.setAttribute('aria-hidden','false');
+                document.body.style.overflow = 'hidden';
+                // focus the close button for accessibility
+                closeBtn.focus();
+            }
+
+            function closeLightbox(){
+                lightbox.classList.remove('open');
+                lightbox.setAttribute('aria-hidden','true');
+                lbImg.src = '';
+                lbImg.alt = '';
+                lbCaption.textContent = '';
+                document.body.style.overflow = '';
+            }
+
+            // Open when clicking a script screenshot
+            document.querySelectorAll('.script-screenshot-grid img').forEach(img => {
+                img.style.cursor = 'zoom-in';
+                img.addEventListener('click', ()=> openLightbox(img.src, img.alt));
+            });
+
+            // Close on backdrop or close button
+            lightbox.addEventListener('click', (e)=>{
+                if(e.target === lightbox || e.target === closeBtn) closeLightbox();
+            });
+
+            // Close on Esc
+            document.addEventListener('keydown', (e)=>{
+                if(e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
+            });
+        })();
+    </script>
+</body>
+</html>
